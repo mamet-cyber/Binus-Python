@@ -1,0 +1,15 @@
+def rerata_nilai_mhs(nama, dataDict):
+    if nama in dataDict:
+        nilai_prak = dataDict[nama]
+        for nilai in nilai_prak:
+            print(nilai, end=" ")
+        print() 
+        
+        rerata = sum(nilai_prak) / len(nilai_prak)
+        print("Rerata nilai praktikum", int(rerata))
+    else:
+        print()
+
+name = input("Masukkan nama: ")
+dataDict = {'Icha': [80, 70, 70, 80]}
+rerata_nilai_mhs(name, dataDict)
